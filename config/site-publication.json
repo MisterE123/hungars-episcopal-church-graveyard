@@ -1810,10 +1810,10 @@
     "assets/converted/ad947924-17a7-4da2-8426-7cb75d24cf61/source-lod.rad",
     "assets/navigation.worker-CcTyS6Yv.js",
     "assets/paged-physics.worker-DYxyguzu.js",
-    "assets/ui-DSfFzBqK.js",
-    "assets/ui-Dx8T_88w.css",
-    "assets/viewer-BAQ13NS8.js",
-    "assets/viewer-DhsH_oLp.css",
+    "assets/ui-BLT8f2rO.js",
+    "assets/ui-C6OkI2UX.css",
+    "assets/viewer-BJ91qBus.css",
+    "assets/viewer-zT3fQ2rR.js",
     "colliders/09cfb1a2-2149-483a-876c-c118d84c797b/nav/-1_-1.bin",
     "colliders/09cfb1a2-2149-483a-876c-c118d84c797b/nav/-1_-2.bin",
     "colliders/09cfb1a2-2149-483a-876c-c118d84c797b/nav/-1_0.bin",
@@ -6335,6 +6335,7 @@
     "imports/1dda2b2e-5742-465c-8573-98bd557f366f/20260929_143003.jpg",
     "imports/226ebad1-9ce1-4f6d-a2cf-e67917dd7ee2/20260929_142753.jpg",
     "imports/22745c53-5d7c-426d-8d2a-e80ac916efd7/20260929_142948.jpg",
+    "imports/25397253-c542-41cb-a3b8-69a30f96cfb5/chesapeake-small-size-color-16.png",
     "imports/2e8edfa7-05f6-4085-9801-9f2af5dfb09a/20260929_142746.jpg",
     "imports/2f70735f-3479-4a1c-87db-feb630c81a84/20260929_143008.jpg",
     "imports/3b34fff7-16c3-40bb-82c1-99606e9a8932/20260929_142626.jpg",
@@ -6380,10 +6381,12 @@
     "imports/e3ff900d-bd13-4ef1-95d2-5493f26c9c00/20260929_142315.jpg",
     "imports/e92b3dbb-c952-4733-be05-234f3b55cc48/20260929_142331.jpg",
     "imports/eac00acb-2fb0-412e-8647-61f646fca4c4/20260929_143031.jpg",
+    "imports/eebc403f-5026-4aad-a9b3-c2e22e9aa890/chesapeake-stacked-color.svg",
     "imports/f756d21e-3d3f-4c1a-a70e-f0d71689d39c/20260929_142720.jpg",
     "imports/f9a2a127-411a-46f0-b3ba-05b753f5f10d/20260929_142336.jpg",
     "imports/fa8f5dab-4e3c-48fb-9330-d3c41c24f7a3/20260929_142436.jpg",
     "index.html",
+    "licenses/3DGS-Perspectives-Studio-LICENSE.txt",
     "licenses/@dimforge_rapier3d-compat.txt",
     "licenses/@noble_hashes.txt",
     "licenses/@peculiar_asn1-cms.txt",
@@ -6433,7 +6436,6 @@
     "licenses/@types_use-sync-external-store.txt",
     "licenses/Google-Material-Symbols-LICENSE.txt",
     "licenses/Node-LICENSE.txt",
-    "licenses/Spark-Tour-Studio-LICENSE.txt",
     "licenses/THIRD_PARTY.md",
     "licenses/ansi-regex.txt",
     "licenses/ansi-styles.txt",
@@ -6794,8 +6796,8 @@
   ],
   "source": {
     "commit": "14dd96cc428d436080bc2fc3b388c5b43ea512dd",
-    "modified": false,
-    "snapshot": "ac6b6dad6e2df95497541317c5734e727ff3bfefe2fb9a043b01f874b3ec99aa"
+    "modified": true,
+    "snapshot": "aef3720a79387f0a2b6e12b64bc876ff00ff8714e130fdedd8cf65dfdc417d02"
   },
-  "appVersion": "1.21.3"
+  "appVersion": "1.22.1"
 }

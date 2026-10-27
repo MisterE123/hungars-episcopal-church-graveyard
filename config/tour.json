@@ -1,4 +1,11 @@
 {
+  "branding": {
+    "name": "Chesapeake Perspectives",
+    "website": "www.chesapeakeperspectives.com",
+    "logo": "imports/eebc403f-5026-4aad-a9b3-c2e22e9aa890/chesapeake-stacked-color.svg",
+    "favicon": "imports/25397253-c542-41cb-a3b8-69a30f96cfb5/chesapeake-small-size-color-16.png",
+    "footer": "\nCredits:\nHungars' Cure parish site:\nhttp://hungarscureparish.org/\nHungars' Graveyard Documentation that was referred to in this project:\nhttps://www.hungarscureparish.org/_files/ugd/ae38be_32f13ed488a843c9aafd728451032a51.pdf\n\nTour made by Gaudeor Rudmin using 3DGS Perspectives Studio:\nhttps://github.com/MisterE123/spark-tour-studio\nCaptured on a Pocket 3D with DJI Osmo and a Mini 4 pro drone."
+  },
   "appearance": {
     "glassShade": 0.36
   },
@@ -102,7 +109,7 @@
   },
   "version": 1,
   "title": "Hungar's Episcopal Church Graveyard",
-  "description": "A digital Graveyard preservation project for the Historic Hungars Episcopal Parish.\nExplore the property or visit a grave. Move around in 3D to explore, and view a high-resolution photo of each headstone by opening the info bubble at each stone. Use a VR headset to experience the site in-person. Photorealism takes a moment to load; please be patient.\n\nCredits:\nHungars' Cure parish site:\nhttp://hungarscureparish.org/\nHungars' Graveyard Documentation that was referred to in this project:\nhttps://www.hungarscureparish.org/_files/ugd/ae38be_32f13ed488a843c9aafd728451032a51.pdf\n\nTour made by Gaudeor Rudmin using Spark Tour Studio:\nhttps://github.com/MisterE123/spark-tour-studio\nCaptured on a Pocket 3D with DJI Osmo and a Mini 4 pro drone.",
+  "description": "A digital Graveyard preservation project for the Historic Hungars Episcopal Parish.\nExplore the property or visit a grave. Move around in 3D to explore, and view a high-resolution photo of each headstone by opening the info bubble at each stone. Use a VR headset to experience the site in-person.\n\nPhotorealism takes a moment to load; please be patient.\n",
   "cover": "",
   "startScene": "8ca6e963-7e3f-4cc2-939c-919ecf285923",
   "scenes": [
