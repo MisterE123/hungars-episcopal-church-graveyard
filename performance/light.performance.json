@@ -3,6 +3,8 @@
   "version": 1,
   "name": "Lightweight",
   "settings": {
+    "adaptiveDetail": true,
+    "adaptiveTargetFps": 60,
     "pagedExtSplats": true,
     "pixelRatio": 1,
     "lodSplatCount": 0,

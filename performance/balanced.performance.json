@@ -3,6 +3,8 @@
   "version": 1,
   "name": "Balanced",
   "settings": {
+    "adaptiveDetail": true,
+    "adaptiveTargetFps": 60,
     "pagedExtSplats": true,
     "pixelRatio": 1.5,
     "lodSplatCount": 0,

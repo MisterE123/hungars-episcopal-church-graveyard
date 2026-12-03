@@ -1,0 +1,90 @@
+{
+  "version": "1.1",
+  "asset": {
+    "generator": "splat-transform v3.13.1"
+  },
+  "gridBounds": {
+    "min": [
+      -110.4,
+      -32.800000000000004,
+      -90.4
+    ],
+    "max": [
+      79.20000000000002,
+      77.6,
+      100
+    ]
+  },
+  "sceneBounds": {
+    "min": [
+      -121.55586254531524,
+      -48.30994096450886,
+      -114.5028075669797
+    ],
+    "max": [
+      119.11782238253943,
+      76.85271993483093,
+      120.02322099937221
+    ]
+  },
+  "voxelResolution": 0.2,
+  "leafSize": 4,
+  "treeDepth": 8,
+  "numInteriorNodes": 133950,
+  "numMixedLeaves": 356231,
+  "nodeCount": 763718,
+  "leafDataCount": 712462,
+  "studio": {
+    "version": 1,
+    "sourceTransform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -1.5707963267948966,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "volumes": [
+      {
+        "id": "dd2b1611-bd3a-4415-a97d-3bc0d4b95188",
+        "type": "ball",
+        "operation": "add",
+        "position": [
+          -15.314599160610669,
+          -5.835463239852508,
+          -22.060067968050205
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          92.98508649686865,
+          92.98508649686865,
+          92.98508649686865
+        ]
+      }
+    ],
+    "scope": "selected",
+    "options": {
+      "detail": "auto",
+      "sceneType": "open",
+      "opacityCutoff": 0.1
+    },
+    "seed": [
+      -54.97097610252016,
+      23.037727227270487,
+      -22.664620007971642
+    ],
+    "capsule": {
+      "height": 1.7,
+      "radius": 0.2
+    }
+  }
+}

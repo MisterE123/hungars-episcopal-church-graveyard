@@ -15,31 +15,14 @@
     "distanceFade": 0.63
   },
   "performance": {
-    "defaultPresetId": "detail",
-    "defaultSettings": {
-      "pagedExtSplats": true,
-      "pixelRatio": 2,
-      "lodSplatCount": 0,
-      "lodSplatScale": 1.5,
-      "lodRenderScale": 1,
-      "maxSh": 3,
-      "minSortIntervalMs": 0,
-      "sortRadial": true,
-      "minPixelRadius": 0,
-      "maxPixelRadius": 512,
-      "maxStdDev": 2.8284271247461903,
-      "minAlpha": 0.00196078431372549,
-      "coneFov0": 90,
-      "coneFov": 120,
-      "coneFoveate": 0.4,
-      "behindFoveate": 0.2,
-      "xrFoveation": 1
-    },
+    "defaultPresetId": "balanced",
     "presets": [
       {
         "id": "balanced",
         "name": "Balanced",
         "settings": {
+          "adaptiveDetail": true,
+          "adaptiveTargetFps": 60,
           "pagedExtSplats": true,
           "pixelRatio": 1.5,
           "lodSplatCount": 0,
@@ -63,6 +46,8 @@
         "id": "light",
         "name": "Lightweight",
         "settings": {
+          "adaptiveDetail": true,
+          "adaptiveTargetFps": 60,
           "pagedExtSplats": true,
           "pixelRatio": 1,
           "lodSplatCount": 0,
@@ -86,23 +71,48 @@
         "id": "detail",
         "name": "High detail",
         "settings": {
+          "radix": {
+            "method": "ewa",
+            "sortBits": 24,
+            "sortMode": "auto",
+            "autoSortDistance": 0.05,
+            "autoSortAngle": 5,
+            "selectedSplatBudget": 5000000,
+            "residentSplatBudget": 16000000,
+            "lodBaseDistance": 17,
+            "lodMultiplier": 3,
+            "lodBehindPenalty": 2,
+            "lodUnderfill": 5,
+            "lodRangeMin": 0,
+            "lodRangeMax": 7,
+            "lodBudgetMode": "limit",
+            "lodUpdateDistance": 0.5,
+            "lodUpdateAngle": 90,
+            "minContribution": 0,
+            "blurAmount": 0.3,
+            "preBlurAmount": 0,
+            "sortGuard": 0,
+            "xrResolutionScale": 1
+          },
+          "adaptiveDetail": true,
+          "adaptiveTargetFps": 60,
           "pagedExtSplats": true,
           "pixelRatio": 2,
           "lodSplatCount": 0,
           "lodSplatScale": 1.5,
           "lodRenderScale": 1,
           "maxSh": 3,
-          "minSortIntervalMs": 0,
-          "sortRadial": true,
-          "minPixelRadius": 0,
+          "minSortIntervalMs": 10,
+          "sortRadial": false,
+          "minPixelRadius": 0.5,
           "maxPixelRadius": 512,
-          "maxStdDev": 2.8284271247461903,
+          "maxStdDev": 3,
           "minAlpha": 0.00196078431372549,
           "coneFov0": 90,
           "coneFov": 120,
           "coneFoveate": 0.4,
           "behindFoveate": 0.2,
-          "xrFoveation": 1
+          "xrFoveation": 0.8
         }
       }
     ]
@@ -114,6 +124,11 @@
   "startScene": "8ca6e963-7e3f-4cc2-939c-919ecf285923",
   "scenes": [
     {
+      "performance": {
+        "radix": {
+          "lodBaseDistance": 25
+        }
+      },
       "bubbles": {
         "sizeMultiplier": 4,
         "fadeDistance": null,
@@ -123,7 +138,6 @@
       "vrScale": 0.25,
       "collisionAuthoring": {
         "scope": "selected",
-        "format": "paged",
         "volumes": [
           {
             "id": "dd2b1611-bd3a-4415-a97d-3bc0d4b95188",
@@ -147,14 +161,9 @@
           }
         ],
         "options": {
-          "detail": 0.5,
-          "pageSize": 8,
-          "surface": "smooth",
-          "smoothing": 0.35,
-          "wallHeight": 3,
-          "extrudeUp": false,
-          "ignoreTransparent": true,
-          "opacityCutoff": 0.63
+          "detail": "auto",
+          "sceneType": "open",
+          "opacityCutoff": 0.1
         }
       },
       "background": {
@@ -165,7 +174,7 @@
       },
       "id": "8ca6e963-7e3f-4cc2-939c-919ecf285923",
       "name": "Hungars Aerial",
-      "source": "assets/converted/8d202fe8-3658-4be3-b8e0-712a3d17bbdb/source-lod.rad",
+      "source": "assets/sogs/0d10ad60-2405-4c78-a45f-4b7bb6abcd7b/lod-meta.json",
       "thumbnail": "",
       "transform": {
         "position": [
@@ -180,7 +189,7 @@
         ],
         "scale": 1
       },
-      "collider": "colliders/895389a1-e6f0-4a04-bcd8-8d9285d01031/scene.collision.json",
+      "collider": "colliders/c5c96fb4-2f26-48c9-ad30-91b634c90aa6/scene.voxel.json",
       "colliderTransform": {
         "position": [
           0,
@@ -202,6 +211,22 @@
       "walkStart": "start",
       "viewpoints": [
         {
+          "extendedDescription": {
+            "enabled": false,
+            "richText": {
+              "version": 1,
+              "doc": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": []
+                  }
+                ]
+              }
+            },
+            "links": []
+          },
           "type": "orbit",
           "autoAnimate": true,
           "orbit": {
@@ -346,7 +371,6 @@
     {
       "collisionAuthoring": {
         "scope": "selected",
-        "format": "paged",
         "volumes": [
           {
             "id": "ef96a72e-cb31-45a3-bb49-f5135e69d400",
@@ -354,7 +378,7 @@
             "operation": "add",
             "position": [
               -5.62883723262814,
-              -0.9303510825278336,
+              -2.658264193093104,
               -6.793781032596285
             ],
             "rotation": [
@@ -364,20 +388,15 @@
             ],
             "size": [
               27.394314844825566,
-              3,
+              8.379848569287232,
               25.01397581573812
             ]
           }
         ],
         "options": {
-          "detail": 0.1,
-          "pageSize": 8,
-          "surface": "smooth",
-          "smoothing": 0.35,
-          "wallHeight": 5,
-          "extrudeUp": true,
-          "ignoreTransparent": true,
-          "opacityCutoff": 0.27
+          "detail": "auto",
+          "sceneType": "open",
+          "opacityCutoff": 0.46
         }
       },
       "background": {
@@ -390,7 +409,7 @@
       "walkStepHeight": 0.52,
       "id": "2bda40a6-e114-4ee2-886d-44cc1999b77d",
       "name": "North Graveyard",
-      "source": "assets/converted/85e928b4-a04d-4443-93ab-682527c25a92/source-lod.rad",
+      "source": "assets/sogs/38e93fa6-fb66-455d-ae22-7eacc9b6f195/lod-meta.json",
       "thumbnail": "",
       "transform": {
         "position": [
@@ -405,7 +424,7 @@
         ],
         "scale": 1
       },
-      "collider": "colliders/09cfb1a2-2149-483a-876c-c118d84c797b/scene.collision.json",
+      "collider": "colliders/53af6db2-bcfa-44b3-bde4-340e05dac931/scene.voxel.json",
       "colliderTransform": {
         "position": [
           0,
@@ -962,7 +981,6 @@
     {
       "collisionAuthoring": {
         "scope": "selected",
-        "format": "paged",
         "volumes": [
           {
             "id": "a85bda7b-9f05-47f9-81ba-4302c423d9c8",
@@ -986,20 +1004,21 @@
           }
         ],
         "options": {
-          "detail": 0.1,
-          "pageSize": 8,
-          "surface": "smooth",
-          "smoothing": 0.35,
-          "wallHeight": 3,
-          "extrudeUp": false,
-          "ignoreTransparent": true,
-          "opacityCutoff": 0.15
+          "detail": "auto",
+          "sceneType": "open",
+          "opacityCutoff": 0.42
         }
+      },
+      "background": {
+        "type": "solid",
+        "color": "#a5c4ee",
+        "topColor": "#a5c4ee",
+        "bottomColor": "#0b151d"
       },
       "walkHeight": 1.5,
       "id": "50664aa4-e0a3-4914-96fb-b2688a54045b",
       "name": "East Inside Graveyard",
-      "source": "assets/converted/2a6f87ab-4710-4159-a96f-9b95584597eb/source-lod.rad",
+      "source": "assets/sogs/b74e3794-d255-4dac-9500-b3ea9b18b512/lod-meta.json",
       "thumbnail": "",
       "transform": {
         "position": [
@@ -1014,7 +1033,7 @@
         ],
         "scale": 1
       },
-      "collider": "colliders/1a6d8312-9aae-42d0-bdb8-2ac973287178/scene.collision.json",
+      "collider": "colliders/5a8e538e-d076-4f6c-88aa-986e5bf43fbb/scene.voxel.json",
       "colliderTransform": {
         "position": [
           0,
@@ -1308,7 +1327,6 @@
     {
       "collisionAuthoring": {
         "scope": "selected",
-        "format": "paged",
         "volumes": [
           {
             "id": "f9f09db2-5d80-42a6-b966-de6e804bd217",
@@ -1332,20 +1350,21 @@
           }
         ],
         "options": {
-          "detail": 0.1,
-          "pageSize": 8,
-          "surface": "smooth",
-          "smoothing": 0.35,
-          "wallHeight": 3,
-          "extrudeUp": false,
-          "ignoreTransparent": true,
-          "opacityCutoff": 0.32
+          "detail": "auto",
+          "sceneType": "open",
+          "opacityCutoff": 0.44
         }
+      },
+      "background": {
+        "type": "solid",
+        "color": "#79a8f7",
+        "topColor": "#79a8f7",
+        "bottomColor": "#0b151d"
       },
       "walkHeight": 1.4,
       "id": "78d4ec0f-7bc0-4e38-9ef9-c3aa79f432ab",
       "name": "East Outside Graveyard",
-      "source": "assets/converted/6c294499-f00c-4e75-9f74-261bf7b20048/source-lod.rad",
+      "source": "assets/sogs/42ee6075-01d3-49bc-b8ee-e63da3b9f072/lod-meta.json",
       "thumbnail": "",
       "transform": {
         "position": [
@@ -1360,7 +1379,7 @@
         ],
         "scale": 1
       },
-      "collider": "colliders/ae41d710-277d-4d2b-876c-efed900e68ce/scene.collision.json",
+      "collider": "colliders/f0bd10e2-fa42-419b-9257-b60471f27862/scene.voxel.json",
       "colliderTransform": {
         "position": [
           0,
@@ -1648,7 +1667,6 @@
     {
       "collisionAuthoring": {
         "scope": "selected",
-        "format": "paged",
         "volumes": [
           {
             "id": "144f1804-70da-4ce7-bc89-76b587cc4a26",
@@ -1672,19 +1690,20 @@
           }
         ],
         "options": {
-          "detail": 0.1,
-          "pageSize": 8,
-          "surface": "smooth",
-          "smoothing": 0.35,
-          "wallHeight": 3,
-          "extrudeUp": false,
-          "ignoreTransparent": true,
-          "opacityCutoff": 0.15
+          "detail": "auto",
+          "sceneType": "open",
+          "opacityCutoff": 0.5
         }
+      },
+      "background": {
+        "type": "solid",
+        "color": "#8eb7ea",
+        "topColor": "#8eb7ea",
+        "bottomColor": "#0b151d"
       },
       "id": "47eb41bc-d4db-48c1-af58-f4b7e264b11d",
       "name": "South Inside Graveyard",
-      "source": "assets/converted/3430eb34-10e5-4217-ab80-48dc0f8985a5/source-lod.rad",
+      "source": "assets/sogs/f27189c1-f97f-4878-81d4-e9f8a7ec6861/lod-meta.json",
       "thumbnail": "",
       "transform": {
         "position": [
@@ -1699,7 +1718,7 @@
         ],
         "scale": 1
       },
-      "collider": "colliders/86bd559c-75b7-42ef-b69d-0070e04e4b1f/scene.collision.json",
+      "collider": "colliders/183c9e33-45f0-4904-8003-04be518f60b7/scene.voxel.json",
       "colliderTransform": {
         "position": [
           0,
@@ -1974,7 +1993,6 @@
     {
       "collisionAuthoring": {
         "scope": "selected",
-        "format": "paged",
         "volumes": [
           {
             "id": "9548f6c3-107f-4d12-bd59-1134d5882f8d",
@@ -1998,23 +2016,20 @@
           }
         ],
         "options": {
-          "detail": 0.1,
-          "pageSize": 8,
-          "surface": "smooth",
-          "smoothing": 0.35,
-          "wallHeight": 3,
-          "extrudeUp": false,
-          "ignoreTransparent": true,
-          "opacityCutoff": 0.15
+          "detail": "auto",
+          "sceneType": "open",
+          "opacityCutoff": 0.42
         }
       },
       "background": {
         "type": "solid",
-        "color": "#000000"
+        "color": "#9bc9fb",
+        "topColor": "#9bc9fb",
+        "bottomColor": "#000000"
       },
       "id": "dbdb1d17-ce5e-4988-a838-df9e99b42e38",
       "name": "Southeast Graveyard",
-      "source": "assets/converted/ad947924-17a7-4da2-8426-7cb75d24cf61/source-lod.rad",
+      "source": "assets/sogs/37420dcd-7ddd-426d-a6e4-ac89f93b055b/lod-meta.json",
       "thumbnail": "",
       "transform": {
         "position": [
@@ -2029,7 +2044,7 @@
         ],
         "scale": 1
       },
-      "collider": "colliders/a3b68c78-1432-4a70-82fb-3152c8067e8e/scene.collision.json",
+      "collider": "colliders/e4862980-8a71-40a1-9667-f6857998d37f/scene.voxel.json",
       "colliderTransform": {
         "position": [
           0,
@@ -2628,7 +2643,6 @@
     {
       "collisionAuthoring": {
         "scope": "selected",
-        "format": "paged",
         "volumes": [
           {
             "id": "ad0c042f-a9e8-4370-a6d9-e0e786a31c8b",
@@ -2652,19 +2666,20 @@
           }
         ],
         "options": {
-          "detail": 0.1,
-          "pageSize": 8,
-          "surface": "smooth",
-          "smoothing": 0.35,
-          "wallHeight": 3,
-          "extrudeUp": false,
-          "ignoreTransparent": true,
-          "opacityCutoff": 0.15
+          "detail": "auto",
+          "sceneType": "open",
+          "opacityCutoff": 0.45
         }
+      },
+      "background": {
+        "type": "solid",
+        "color": "#d2dcee",
+        "topColor": "#d2dcee",
+        "bottomColor": "#0b151d"
       },
       "id": "49d0a79f-9714-41b4-83f4-e99095220b71",
       "name": "South Graveyard",
-      "source": "assets/converted/3b21bd65-f619-4469-84b0-1b5123bb64da/source-lod.rad",
+      "source": "assets/sogs/e7d44a35-5490-4561-9d52-e09faa27449c/lod-meta.json",
       "thumbnail": "",
       "transform": {
         "position": [
@@ -2679,7 +2694,7 @@
         ],
         "scale": 1
       },
-      "collider": "colliders/76d9d2eb-aded-4d2c-9e9c-3605c03410ef/scene.collision.json",
+      "collider": "colliders/9d52c9f4-e51f-4f92-b52c-a05ba9dea78d/scene.voxel.json",
       "colliderTransform": {
         "position": [
           0,

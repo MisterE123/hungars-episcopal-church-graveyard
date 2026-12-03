@@ -1,5 +1,58 @@
 [
   {
+    "name": "@sparkjsdev/radix",
+    "version": "0.0.1",
+    "license": "MIT",
+    "copyright": "2026 WORLD LABS TECHNOLOGIES, INC.",
+    "commit": "d28c7d31790dff721c5868b1ded17ce95dbc88da",
+    "notice": "Radix-LICENSE.txt",
+    "thirdPartyNotices": "Radix-THIRD-PARTY-NOTICES.txt"
+  },
+  {
+    "name": "World Labs Radix SOGS LoD example adapter",
+    "license": "MIT",
+    "copyright": "2026 WORLD LABS TECHNOLOGIES, INC.",
+    "commit": "d28c7d31790dff721c5868b1ded17ce95dbc88da",
+    "source": "https://github.com/sparkjsdev/radix/tree/d28c7d31790dff721c5868b1ded17ce95dbc88da/examples/sogs",
+    "notice": "Radix-LICENSE.txt",
+    "derivedFromNotice": "PlayCanvas-engine-LICENSE.txt",
+    "modifications": "Radix-SOGS-ADAPTER.md",
+    "provenance": "Radix-PROVENANCE.json"
+  },
+  {
+    "name": "SuperSplat Viewer (voxel collision, shared/voxel)",
+    "version": "1.44.0",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2011-2026 PlayCanvas Ltd.",
+    "commit": "1f3e986b3278fb66b089d174df0319e42405ed14",
+    "source": "https://github.com/playcanvas/supersplat-viewer/tree/1f3e986b3278fb66b089d174df0319e42405ed14",
+    "notice": "SuperSplat-Viewer-LICENSE.txt",
+    "files": [
+      "collision.mjs",
+      "walker.mjs",
+      "flyer.mjs"
+    ]
+  },
+  {
+    "name": "PlayCanvas splat-transform (voxel collision, shared/voxel)",
+    "version": "3.13.1",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2011-2026 PlayCanvas Ltd.",
+    "commit": "6a750f9a468ec3560a86a37d137d4132f6167938",
+    "source": "https://github.com/playcanvas/splat-transform/tree/6a750f9a468ec3560a86a37d137d4132f6167938",
+    "notice": "PlayCanvas-splat-transform-LICENSE.txt",
+    "files": [
+      "octree-builder.mjs"
+    ]
+  },
+  {
+    "name": "libwebp (WebAssembly build shipped in @playcanvas/splat-transform)",
+    "license": "BSD-3-Clause",
+    "copyright": "Copyright (c) 2010, Google Inc.",
+    "source": "https://github.com/webmproject/libwebp",
+    "notice": "libwebp-COPYING.txt"
+  },
+  {
     "name": "@sparkjsdev/spark",
     "version": "2.4.0",
     "license": "MIT"
@@ -8,11 +61,6 @@
     "name": "three",
     "version": "0.186.1",
     "license": "MIT"
-  },
-  {
-    "name": "@dimforge/rapier3d-compat",
-    "version": "0.21.0",
-    "license": "Apache-2.0"
   },
   {
     "name": "react",
@@ -35,23 +83,13 @@
     "license": "MIT"
   },
   {
-    "name": "recast-navigation",
-    "version": "0.43.1",
+    "name": "@playcanvas/splat-transform",
+    "version": "3.13.1",
     "license": "MIT"
   },
   {
-    "name": "@recast-navigation/core",
-    "version": "0.43.1",
-    "license": "MIT"
-  },
-  {
-    "name": "@recast-navigation/generators",
-    "version": "0.43.1",
-    "license": "MIT"
-  },
-  {
-    "name": "@recast-navigation/wasm",
-    "version": "0.43.1",
+    "name": "playcanvas",
+    "version": "2.24.3",
     "license": "MIT"
   },
   {

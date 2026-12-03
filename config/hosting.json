@@ -1,4 +1,12 @@
 {
   "assetBaseUrl": "./",
-  "sceneUrls": {}
+  "sceneUrls": {
+    "8ca6e963-7e3f-4cc2-939c-919ecf285923": "assets/sogs/0d10ad60-2405-4c78-a45f-4b7bb6abcd7b/lod-meta.json",
+    "2bda40a6-e114-4ee2-886d-44cc1999b77d": "assets/sogs/38e93fa6-fb66-455d-ae22-7eacc9b6f195/lod-meta.json",
+    "50664aa4-e0a3-4914-96fb-b2688a54045b": "assets/sogs/b74e3794-d255-4dac-9500-b3ea9b18b512/lod-meta.json",
+    "78d4ec0f-7bc0-4e38-9ef9-c3aa79f432ab": "assets/sogs/42ee6075-01d3-49bc-b8ee-e63da3b9f072/lod-meta.json",
+    "47eb41bc-d4db-48c1-af58-f4b7e264b11d": "assets/sogs/f27189c1-f97f-4878-81d4-e9f8a7ec6861/lod-meta.json",
+    "dbdb1d17-ce5e-4988-a838-df9e99b42e38": "assets/sogs/37420dcd-7ddd-426d-a6e4-ac89f93b055b/lod-meta.json",
+    "49d0a79f-9714-41b4-83f4-e99095220b71": "assets/sogs/e7d44a35-5490-4561-9d52-e09faa27449c/lod-meta.json"
+  }
 }
